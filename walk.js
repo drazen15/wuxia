@@ -166,15 +166,21 @@
     const animated=state!=='loop' || active===2 || active===3 || active===5 || desired!==active;
     if(animated && !waiting) requestTick(); else lastTime=0;
   }
+  function setMotionLabel(){
+    toggle.textContent=document.documentElement.lang==='en'
+      ? (enabled?'Walking: on':'Walking: off')
+      : (enabled?'行走动画：开':'行走动画：关');
+  }
+  document.addEventListener('wuxia-language',()=>{setMotionLabel();requestTick();});
   function onToggle(){
     enabled=!enabled;toggle.setAttribute('aria-pressed',String(enabled));
-    toggle.textContent=`行走动画：${enabled?'开':'关'}`;
+    setMotionLabel();
     actor.style.display=enabled?'':'none';
     document.querySelector('.ending .end-sprite').style.opacity=enabled?'0':'1';
     lastTime=0;requestTick();
   }
   toggle.setAttribute('aria-pressed',String(enabled));
-  toggle.textContent=`行走动画：${enabled?'开':'关'}`;
+  setMotionLabel();
   actor.style.display=enabled?'':'none';
   document.querySelector('.ending .end-sprite').style.opacity=enabled?'0':'1';
   replay.addEventListener('click',()=>{

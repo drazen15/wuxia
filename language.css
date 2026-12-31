@@ -1,0 +1,69 @@
+.topbar .read-link, .top > a:not(.brand) {
+  margin-left: auto;
+  white-space: nowrap;
+}
+.language-switch:not([hidden]) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 36px;
+  min-width: 86px;
+  margin-left: clamp(14px, 2.4vw, 38px);
+  padding: 7px 12px;
+  background: #211b18ba;
+  border: 1px solid #d5b68ab3;
+  color: #ffebcc;
+  border-radius: 20px;
+  cursor: pointer;
+  font: 13px/1.3 system-ui, sans-serif;
+  white-space: nowrap;
+}
+.language-switch:hover { background: #493427; border-color: #e8c695; }
+.language-switch:focus-visible { outline: 2px solid #ffdeb1; outline-offset: 4px; }
+
+html[lang=en] body { font-family: Georgia, 'Times New Roman', serif; }
+html[lang=en] :is(.topbar,.top,.read-link,h1,h2,.hero-sub,.prose,.emphasis,.end-verse,.end-links a,.range,nav a,aside span,li p,time,.na,footer) { letter-spacing: normal; }
+html[lang=en] :is(.topbar,.top,.read-link) { font-size: 15px; }
+html[lang=en] :is(.eyebrow,.chapter-sub,.end-label,.end-mark,.folio,.hero-meta,.hero-bottom,.pathline) { letter-spacing: .08em; line-height: 1.6; }
+html[lang=en] .prose { font-size: 19px; line-height: 1.8; hyphens: auto; overflow-wrap: break-word; }
+html[lang=en] .chapter-head { display: block; }
+html[lang=en] .chapter-no { display: inline-block; writing-mode: horizontal-tb; padding: 6px 10px; margin-bottom: 12px; }
+html[lang=en] .end-verse { text-wrap: balance; line-height: 1.65; }
+html[lang=en] aside h2 { font-size: clamp(22px, 2.9vw, 31px); }
+html[lang=en] .end-links { gap: 12px 32px; }
+html[lang=en] .end-links a { font-size: 16px; }
+html[lang=en] .end-links a + a { margin-top: 12px; }
+@media (min-width: 701px) {
+  html[lang=en] .end-links a + a { margin-top: 46px; }
+}
+@media (max-width: 700px) {
+  .brand .brand-extra { display: none; }
+  .topbar,.top { padding: 18px 4%; letter-spacing: .04em; }
+  .top .brand,.topbar .brand { gap: 7px; font-size: 12px; }
+  .topbar .read-link { font-size: 12px; letter-spacing: .04em; }
+  .topbar .read-link span { margin-left: 2px; }
+  .language-switch:not([hidden]) { min-width: 76px; min-height: 38px; margin-left: 10px; gap: 5px; font-size: 12px; padding: 7px 8px; }
+  html[lang=en] .brand { max-width: 158px; line-height: 1.24; font-size: 14px; }
+  html[lang=en] :is(.topbar,.top,.read-link) { font-size: 14px; }
+  html[lang=en] .hero h1 { font-size: clamp(52px, 14vw, 72px); }
+  html[lang=en] .hero-sub { line-height: 1.6; font-size: 17px; }
+  html[lang=en] .pathline { text-align: center; }
+  html[lang=en] .prose { font-size: 17px; line-height: 1.75; }
+  html[lang=en] .prose .emphasis { line-height: 1.55; }
+  html[lang=en] .inside h1 { font-size: clamp(26px, 7.7vw, 46px); }
+  html[lang=en] aside h2 { font-size: 26px; }
+  html[lang=en] .months a { padding-inline: 2px; }
+  html[lang=en] .end-mark { max-width: 32ch; margin: auto; }
+}
+@media (max-width: 360px) {
+  .top > a:not(.brand) { font-size: 11px; }
+  html[lang=en] .top > a:not(.brand) { font-size: 13px; }
+  html[lang=en] .brand { max-width: 144px; font-size: 13px; }
+}
+.topbar .brand, .top .brand, .read-link, .top > a, .hero-sub, .inside h1, .range {
+  text-shadow: 0 1px 3px #1a100b, 0 1px 12px #211b18b3;
+}
+html[lang=en] .inside h1 { text-wrap: balance; }
+html[lang=en] .inside .range { font-size: 13px; }
+html[lang=en] li.note time { min-width: 3.6em; }
