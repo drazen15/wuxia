@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>游戏开发日志 · 习武两百年</title>
+<meta name="description" content="从青禾村的第一次对话，到长安十八坊的四季。按日翻阅《习武两百年》的制作手记。">
+<meta name="theme-color" content="#231e19"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<link rel="canonical" href="https://wuxia.42.xyz/rizhi/"><link rel="icon" href="/zhou-sit-icon.png?v=20261109">
+<style>
+:root{--ink:#2d261e;--red:#91422b;--paper:#f6efdf;--edge:#d8c8ad;--sans:system-ui,-apple-system,"PingFang SC",sans-serif;--serif:"Songti SC","STSong","Noto Serif CJK SC","SimSun",serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:75px}
+body{margin:0;font-family:var(--serif);background:var(--paper);color:var(--ink);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:6px}a:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+header{position:relative;color:#fff0d6;background:#211b18;isolation:isolate}
+header:before,header:after{position:absolute;content:"";inset:0;z-index:-1}
+header:before{background:url(/assets/road.png) center 54% /cover;filter:saturate(.8)}
+header:after{background:linear-gradient(90deg,#1e1713eb,#211c1799 42%,#251b151f 90%),linear-gradient(#20191491,transparent 46%,#20171291)}
+.top,footer,.brand,nav,.folio{display:flex;align-items:center;justify-content:space-between}
+.top{padding:25px 5.5%;font-size:13px;letter-spacing:.14em}
+.brand{gap:12px}.seal{line-height:1.06;font-size:12px;letter-spacing:0;padding:4px;border:1px solid #d99c74;color:#f7d6ac}
+.inside,main,.months,footer{width:min(88%,1000px);margin:auto}
+.inside{padding:39px 0 65px}
+.folio{justify-content:flex-start;gap:14px;color:#f1d1a2;font:12px var(--sans);letter-spacing:.28em}
+.folio:before{content:"";width:28px;height:1px;background:#e0a576}
+h1{font-size:clamp(38px,6vw,72px);line-height:1.24;letter-spacing:.115em;margin:17px 0 27px;font-weight:500;text-shadow:0 2px 14px #21181266}
+.range{color:#f2dfbe;font:13px var(--sans);letter-spacing:.12em}
+.rail{position:sticky;top:0;background:#f6efdf;z-index:2;border-bottom:1px solid var(--edge);box-shadow:0 4px 12px #2b1b0b06}
+nav a{padding:20px 1.3%;letter-spacing:.12em;font-size:16px;white-space:nowrap}
+nav a:last-child{color:#78563a;font-size:14px}nav a:hover{color:var(--red)}
+section{display:grid;grid-template-columns:25% 1fr;padding:46px 0 24px;border-bottom:1px solid #bfaa8c}
+aside{position:sticky;top:96px;align-self:start;padding-top:7px}
+h2{font-weight:500;font-size:34px;letter-spacing:.12em;margin:0 0 13px;color:var(--red)}
+aside span{font:12px var(--sans);color:#856846;letter-spacing:.14em}
+ol{list-style:none;margin:0;padding:0}
+li{display:grid;grid-template-columns:96px 1fr;align-items:baseline;padding:16px 0 17px;border-top:1px solid var(--edge);gap:6px}
+li:first-child{border:0;padding-top:8px}
+time,.na{font:14px var(--sans);font-variant-numeric:tabular-nums;letter-spacing:.055em;color:#845437}
+p{margin:0;font-size:clamp(17px,1.6vw,20px);font-weight:500;line-height:1.68;letter-spacing:.045em;text-wrap:pretty}
+p+p{margin-top:7px}
+section:target h2:after{content:"";background:var(--red);width:6px;height:6px;display:inline-block;margin-left:7px;vertical-align:middle;transform:rotate(45deg)}
+footer{padding:40px 0 56px;color:#754a34;font-size:14px;letter-spacing:.12em}
+@media(max-width:700px){.top{font-size:12px;padding:20px 6%}.inside{padding:36px 0 48px}header:before{background-position:60% center}.range{font-size:11px;letter-spacing:.06em}h1{font-size:clamp(31px,9vw,52px);margin:14px 0 24px}.months{width:94%}nav a,nav a:last-child{font-size:14px;letter-spacing:0;padding:17px 4px}section{display:block;padding:28px 0 16px}aside{position:static;display:flex;align-items:center;justify-content:space-between;padding:0 0 14px}h2{margin:0;font-size:26px}li{grid-template-columns:72px 1fr;padding:14px 0}time,.na{font-size:12px}p{font-size:17px;letter-spacing:.01em}footer{font-size:13px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head>
+<body id="top"><header><div class="top"><a href="/" class="brand"><span class="seal" aria-hidden="true">江<br>湖</span>习武两百年</a><a href="/">← 回到江湖手记</a></div>
+<div class="inside"><div class="folio">江 湖 手 记</div><h1>游戏开发日志</h1><div class="range">2026.07.30 — 2026.12.31　·　124 个日子</div></div></header>
+<div class="rail"><nav class="months" aria-label="按月翻阅"><a href="#m07">七月</a><a href="#m08">八月</a><a href="#m09">九月</a><a href="#m10">十月</a><a href="#m11">十一月</a><a href="#m12">十二月</a><a href="#other">待考</a></nav></div>
+<main><section id="m07"><aside><h2>七月</h2><span>2 天</span></aside><ol>
+<li><time datetime="2026-07-30">07 月 30 日</time><div><p>写下《习武两百年》的开发大纲</p></div></li>
+<li><time datetime="2026-07-31">07 月 31 日</time><div><p>从儿时的武侠游戏里找灵感</p><p>练武、种药和结交村民</p></div></li>
+</ol></section>
+<section id="m08"><aside><h2>八月</h2><span>21 天</span></aside><ol>
+<li><time datetime="2026-08-01">08 月 01 日</time><div><p>动手搭第一个灰盒原型</p></div></li>
+<li><time datetime="2026-08-04">08 月 04 日</time><div><p>与人切磋，独自闭关练功</p></div></li>
+<li><time datetime="2026-08-05">08 月 05 日</time><div><p>一个人做游戏，什么最难替代？</p></div></li>
+<li><time datetime="2026-08-06">08 月 06 日</time><div><p>动笔写武侠故事大纲</p><p>游戏策划和开发怎么分工？</p></div></li>
+<li><time datetime="2026-08-07">08 月 07 日</time><div><p>洛阳东街与最早的侠客形象</p></div></li>
+<li><time datetime="2026-08-13">08 月 13 日</time><div><p>各门各派的招式和地盘</p><p>拆解日常任务与角色成长</p></div></li>
+<li><time datetime="2026-08-14">08 月 14 日</time><div><p>画下第一批江湖势力图</p><p>自建帮派的设想</p></div></li>
+<li><time datetime="2026-08-15">08 月 15 日</time><div><p>什么是江湖？</p><p>武术世家与琴棋书画</p></div></li>
+<li><time datetime="2026-08-16">08 月 16 日</time><div><p>只练基本内功，能成为高手吗？</p></div></li>
+<li><time datetime="2026-08-17">08 月 17 日</time><div><p>习武的进步怎么用数字衡量？</p></div></li>
+<li><time datetime="2026-08-20">08 月 20 日</time><div><p>青禾村井边，和村长程伯说话</p><p>从空气墙到穿墙，决定自己摆地图</p></div></li>
+<li><time datetime="2026-08-21">08 月 21 日</time><div><p>新手村的房子占多大地方？</p></div></li>
+<li><time datetime="2026-08-22">08 月 22 日</time><div><p>先画一张简版江湖地图</p><p>重写故事大纲</p></div></li>
+<li><time datetime="2026-08-23">08 月 23 日</time><div><p>江湖风评与入门考验</p></div></li>
+<li><time datetime="2026-08-24">08 月 24 日</time><div><p>中窑庄村的布局与拼装</p><p>一张场景图要怎么拆？</p></div></li>
+<li><time datetime="2026-08-25">08 月 25 日</time><div><p>官府与武术世家</p></div></li>
+<li><time datetime="2026-08-26">08 月 26 日</time><div><p>襄阳武会的场地怎么布置？</p></div></li>
+<li><time datetime="2026-08-27">08 月 27 日</time><div><p>切磋一场能长多少功夫？</p><p>江湖里的物价与生计</p></div></li>
+<li><time datetime="2026-08-28">08 月 28 日</time><div><p>从创建人物到踏入江湖</p><p>主线之外的故事</p></div></li>
+<li><time datetime="2026-08-30">08 月 30 日</time><div><p>给襄阳武会排任务</p></div></li>
+<li><time datetime="2026-08-31">08 月 31 日</time><div><p>一路上能遇到的支线</p><p>对上线时间的期望</p></div></li>
+</ol></section>
+<section id="m09"><aside><h2>九月</h2><span>20 天</span></aside><ol>
+<li><time datetime="2026-09-01">09 月 01 日</time><div><p>把游戏里的数值核对一遍</p></div></li>
+<li><time datetime="2026-09-02">09 月 02 日</time><div><p>从风萧萧到周星星，主角改名了</p></div></li>
+<li><time datetime="2026-09-03">09 月 03 日</time><div><p>人物转身时的正面、侧面和背面</p><p>重新估算做游戏的工作量</p></div></li>
+<li><time datetime="2026-09-04">09 月 04 日</time><div><p>梳理前八章的互动剧情</p><p>角色走到物件背后</p></div></li>
+<li><time datetime="2026-09-05">09 月 05 日</time><div><p>布置市集，摆放树木</p></div></li>
+<li><time datetime="2026-09-06">09 月 06 日</time><div><p>把演武场往外扩一扩</p></div></li>
+<li><time datetime="2026-09-07">09 月 07 日</time><div><p>擂台搭多大才合适？</p></div></li>
+<li><time datetime="2026-09-08">09 月 08 日</time><div><p>对着底图拼装襄阳武会场地</p></div></li>
+<li><time datetime="2026-09-09">09 月 09 日</time><div><p>人站在城门下，比例合适吗？</p><p>武会场上的人物站位</p></div></li>
+<li><time datetime="2026-09-10">09 月 10 日</time><div><p>城墙到了拐角怎么接？</p></div></li>
+<li><time datetime="2026-09-19">09 月 19 日</time><div><p>为第一章的六幕戏画场景</p></div></li>
+<li><time datetime="2026-09-21">09 月 21 日</time><div><p>把前两章的场景连起来</p></div></li>
+<li><time datetime="2026-09-22">09 月 22 日</time><div><p>襄阳城里街头巷尾的日常</p></div></li>
+<li><time datetime="2026-09-23">09 月 23 日</time><div><p>洛阳武会与屋内陈设</p></div></li>
+<li><time datetime="2026-09-24">09 月 24 日</time><div><p>先把主线和地图铺开</p><p>角色换装前的走路姿势</p></div></li>
+<li><time datetime="2026-09-25">09 月 25 日</time><div><p>前十二章地图上的草木</p></div></li>
+<li><time datetime="2026-09-27">09 月 27 日</time><div><p>把后续章节的场景连起来</p></div></li>
+<li><time datetime="2026-09-28">09 月 28 日</time><div><p>四季里的衣裳和房屋</p></div></li>
+<li><time datetime="2026-09-29">09 月 29 日</time><div><p>把地图上的物件重新对齐</p></div></li>
+<li><time datetime="2026-09-30">09 月 30 日</time><div><p>洛阳九区的市井街景</p></div></li>
+</ol></section>
+<section id="m10"><aside><h2>十月</h2><span>31 天</span></aside><ol>
+<li><time datetime="2026-10-01">10 月 01 日</time><div><p>四季更替与昼夜变化</p></div></li>
+<li><time datetime="2026-10-02">10 月 02 日</time><div><p>整张地图能拆出哪些零件？</p></div></li>
+<li><time datetime="2026-10-03">10 月 03 日</time><div><p>山路上的接货与运送</p></div></li>
+<li><time datetime="2026-10-04">10 月 04 日</time><div><p>小屋门前的路怎么铺？</p></div></li>
+<li><time datetime="2026-10-05">10 月 05 日</time><div><p>一张大图看整个江湖</p></div></li>
+<li><time datetime="2026-10-06">10 月 06 日</time><div><p>商铺里是什么样子？</p></div></li>
+<li><time datetime="2026-10-07">10 月 07 日</time><div><p>回头看看先前设计的玩法</p></div></li>
+<li><time datetime="2026-10-08">10 月 08 日</time><div><p>支线任务和隐藏任务</p></div></li>
+<li><time datetime="2026-10-09">10 月 09 日</time><div><p>长安的商店和兵器</p></div></li>
+<li><time datetime="2026-10-10">10 月 10 日</time><div><p>物品和武学的界面怎么排？</p><p>坐骑与跨城出行</p></div></li>
+<li><time datetime="2026-10-11">10 月 11 日</time><div><p>从整幅画里拆出长安的望楼</p></div></li>
+<li><time datetime="2026-10-12">10 月 12 日</time><div><p>广州的货箱与门楼</p></div></li>
+<li><time datetime="2026-10-13">10 月 13 日</time><div><p>逐张找出地图里漏掉的物件</p></div></li>
+<li><time datetime="2026-10-14">10 月 14 日</time><div><p>核对画稿和各自的出处</p></div></li>
+<li><time datetime="2026-10-15">10 月 15 日</time><div><p>从整张图到一件能摆放的东西</p></div></li>
+<li><time datetime="2026-10-16">10 月 16 日</time><div><p>石岸边的系船桩</p></div></li>
+<li><time datetime="2026-10-17">10 月 17 日</time><div><p>竹晒盘与店前的布棚</p></div></li>
+<li><time datetime="2026-10-18">10 月 18 日</time><div><p>核对河内的地图素材</p></div></li>
+<li><time datetime="2026-10-19">10 月 19 日</time><div><p>先拆图还是先摆放？</p></div></li>
+<li><time datetime="2026-10-20">10 月 20 日</time><div><p>把画面拆成能单独摆放的物件</p></div></li>
+<li><time datetime="2026-10-21">10 月 21 日</time><div><p>对着母图逐件检查</p></div></li>
+<li><time datetime="2026-10-22">10 月 22 日</time><div><p>灰瓦小屋和城墙</p></div></li>
+<li><time datetime="2026-10-23">10 月 23 日</time><div><p>斜墙和箭楼怎么接？</p><p>试一试弧墙侧门能不能过人</p></div></li>
+<li><time datetime="2026-10-24">10 月 24 日</time><div><p>图上的木楼和柱廊</p></div></li>
+<li><time datetime="2026-10-25">10 月 25 日</time><div><p>山石和圆拱门楼</p></div></li>
+<li><time datetime="2026-10-26">10 月 26 日</time><div><p>襄阳西市的第一条街</p></div></li>
+<li><time datetime="2026-10-27">10 月 27 日</time><div><p>细看襄阳城里房屋的透视</p></div></li>
+<li><time datetime="2026-10-28">10 月 28 日</time><div><p>人物放到地图上该有多大？</p><p>兵器、药品和随身物件</p></div></li>
+<li><time datetime="2026-10-29">10 月 29 日</time><div><p>逐件整理地图物件的占地</p></div></li>
+<li><time datetime="2026-10-30">10 月 30 日</time><div><p>襄阳的城门与角楼</p></div></li>
+<li><time datetime="2026-10-31">10 月 31 日</time><div><p>码头留多宽合适？</p></div></li>
+</ol></section>
+<section id="m11"><aside><h2>十一月</h2><span>19 天</span></aside><ol>
+<li><time datetime="2026-11-01">11 月 01 日</time><div><p>城墙拐角和门的朝向</p></div></li>
+<li><time datetime="2026-11-02">11 月 02 日</time><div><p>中窑庄的农田和河港</p></div></li>
+<li><time datetime="2026-11-03">11 月 03 日</time><div><p>长安屋檐的弧度</p><p>长安九区与宫城</p></div></li>
+<li><time datetime="2026-11-04">11 月 04 日</time><div><p>青城与开封的街景</p></div></li>
+<li><time datetime="2026-11-05">11 月 05 日</time><div><p>试着走到房子后面</p></div></li>
+<li><time datetime="2026-11-06">11 月 06 日</time><div><p>洛阳街上的房子怎样才能贴住地面？</p></div></li>
+<li><time datetime="2026-11-07">11 月 07 日</time><div><p>从房屋到院墙，重新看透视</p><p>拆开一座城的楼、树与城墙</p></div></li>
+<li><time datetime="2026-11-08">11 月 08 日</time><div><p>做游戏的第一百天，回头看最初的念头</p></div></li>
+<li><time datetime="2026-11-09">11 月 09 日</time><div><p>嘉兴城里的一家布庄</p></div></li>
+<li><time datetime="2026-11-10">11 月 10 日</time><div><p>人物平日用的物件</p></div></li>
+<li><time datetime="2026-11-11">11 月 11 日</time><div><p>长安与五台的地方建筑</p></div></li>
+<li><time datetime="2026-11-13">11 月 13 日</time><div><p>整理前几批制作记录</p></div></li>
+<li><time datetime="2026-11-14">11 月 14 日</time><div><p>广州、襄阳和扬州的码头</p></div></li>
+<li><time datetime="2026-11-16">11 月 16 日</time><div><p>两座院子并排摆，院墙还合得上吗？</p></div></li>
+<li><time datetime="2026-11-17">11 月 17 日</time><div><p>看看襄阳城里的院落</p></div></li>
+<li><time datetime="2026-11-18">11 月 18 日</time><div><p>把各地的建筑理一遍</p></div></li>
+<li><time datetime="2026-11-19">11 月 19 日</time><div><p>两个人在门前走动</p><p>门前屋后的遮挡</p></div></li>
+<li><time datetime="2026-11-20">11 月 20 日</time><div><p>两人同上襄阳擂台</p><p>从城里走到船埠</p></div></li>
+<li><time datetime="2026-11-30">11 月 30 日</time><div><p>人物在不同街区走动</p></div></li>
+</ol></section>
+<section id="m12"><aside><h2>十二月</h2><span>31 天</span></aside><ol>
+<li><time datetime="2026-12-01">12 月 01 日</time><div><p>沧州裁衣铺的店内陈设</p></div></li>
+<li><time datetime="2026-12-02">12 月 02 日</time><div><p>屋后的角色，哪些地方应该露出来？</p></div></li>
+<li><time datetime="2026-12-03">12 月 03 日</time><div><p>五台的塔，从塔座看到塔顶</p></div></li>
+<li><time datetime="2026-12-04">12 月 04 日</time><div><p>从门窗看到屋脊</p></div></li>
+<li><time datetime="2026-12-05">12 月 05 日</time><div><p>按地方整理地图素材</p></div></li>
+<li><time datetime="2026-12-06">12 月 06 日</time><div><p>襄阳的人物与房屋遮挡</p></div></li>
+<li><time datetime="2026-12-07">12 月 07 日</time><div><p>天目的竹丛与山路</p></div></li>
+<li><time datetime="2026-12-08">12 月 08 日</time><div><p>周星星走过嘉兴南湖街</p><p>从黄篷铺走到渡口</p></div></li>
+<li><time datetime="2026-12-09">12 月 09 日</time><div><p>天目院门与寿州商路</p></div></li>
+<li><time datetime="2026-12-10">12 月 10 日</time><div><p>逐栋查看门里门外</p></div></li>
+<li><time datetime="2026-12-11">12 月 11 日</time><div><p>长安主街的大楼往西移</p><p>从十八坊南门走到铁匠铺</p></div></li>
+<li><time datetime="2026-12-12">12 月 12 日</time><div><p>窗格的大小和沿街门面的高度</p></div></li>
+<li><time datetime="2026-12-13">12 月 13 日</time><div><p>从街面一路走到门前</p></div></li>
+<li><time datetime="2026-12-14">12 月 14 日</time><div><p>长安城里的人各有作息</p><p>从建角、拜师到交手</p><p>人物、物件与坐骑图鉴</p></div></li>
+<li><time datetime="2026-12-15">12 月 15 日</time><div><p>用同一个镜头看十一座城</p></div></li>
+<li><time datetime="2026-12-16">12 月 16 日</time><div><p>洛阳陶器铺前，行人走过时屋瓦还清楚吗？</p><p>扬州与瓜洲的街巷摆放</p></div></li>
+<li><time datetime="2026-12-17">12 月 17 日</time><div><p>出门转身时，衣袖怎么动？</p></div></li>
+<li><time datetime="2026-12-18">12 月 18 日</time><div><p>街上走动的人物看得清吗？</p></div></li>
+<li><time datetime="2026-12-19">12 月 19 日</time><div><p>汉水北岸的街景</p></div></li>
+<li><time datetime="2026-12-20">12 月 20 日</time><div><p>让街边的房子有些年头</p></div></li>
+<li><time datetime="2026-12-21">12 月 21 日</time><div><p>对照街面看门的位置</p></div></li>
+<li><time datetime="2026-12-22">12 月 22 日</time><div><p>分区检查城里的建筑</p></div></li>
+<li><time datetime="2026-12-23">12 月 23 日</time><div><p>沿着地图复查道路</p><p>看一看水磨旁边的路</p></div></li>
+<li><time datetime="2026-12-24">12 月 24 日</time><div><p>夏日街头各家门前的景象</p></div></li>
+<li><time datetime="2026-12-25">12 月 25 日</time><div><p>街坊里的人，高矮胖瘦各不相同</p><p>从街口走到家门前</p></div></li>
+<li><time datetime="2026-12-26">12 月 26 日</time><div><p>重画长安十八坊</p><p>在大地图上选路寻人</p></div></li>
+<li><time datetime="2026-12-27">12 月 27 日</time><div><p>同一条街的春夏秋冬</p><p>门前的积雪与街景</p></div></li>
+<li><time datetime="2026-12-28">12 月 28 日</time><div><p>对着整图看局部的接缝</p></div></li>
+<li><time datetime="2026-12-29">12 月 29 日</time><div><p>铁匠铺与盐铺，两堵越离越远的院墙</p><p>入夜之后，哪些窗户该亮起来？</p><p>北海的四季、码头与集市</p></div></li>
+<li><time datetime="2026-12-30">12 月 30 日</time><div><p>从长安建角走到第二章</p><p>试玩记录里，从十八岁走到百岁</p><p>试排长安武会的界面</p></div></li>
+<li><time datetime="2026-12-31">12 月 31 日</time><div><p>苏州枫桥顾堡的冬与夏</p><p>把游戏界面排进一本线装书</p></div></li>
+</ol></section>
+<section id="other"><aside><h2>待考</h2><span>日期未详</span></aside><ol>
+<li><span class="na">未署期</span><div><p>江湖任务与各地人物的相遇</p><p>任务与场景的对应关系</p></div></li>
+</ol></section>
+</main><footer><a href="/">← 回到江湖手记</a><a href="#top">回到卷首 ↑</a></footer></body></html>
